@@ -39,3 +39,4 @@
 - [provider-sync](https://clawskills.sh/skills/c-joey-provider-sync) - Sync provider models into OpenClaw config.
 - [telegram-footer-patch](https://clawskills.sh/skills/c-joey-telegram-footer-patch) - Patch Telegram replies with OpenClaw footer.
 - [zapier-mcp](https://clawskills.sh/skills/maverick-software-zapier-mcp) - Connect 8,000+ apps via Zapier MCP.
+- [clawpage](https://github.com/imyelo/clawpage/blob/main/skills/clawpage/SKILL.md) - turn Openclaw conversation into polished archive webpages.
